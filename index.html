@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="CV dan portofolio digital Hasan Fahmi, pelajar Rekayasa Perangkat Lunak." />
+  <title>Hasan Fahmi | CV & Portofolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Hasan Fahmi beranda"><span class="brand-mark">HF</span><span>Hasan Fahmi</span></a>
+    <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a class="active" href="#home">Beranda</a><a href="#about">Tentang</a><a href="#skills">Kompetensi</a><a href="#portfolio">Portofolio</a><a href="#roadmap">Roadmap</a><a href="#contact">Kontak</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" title="Ubah tema" aria-label="Ubah tema">☼</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shapes" aria-hidden="true"><span class="shape shape-one"></span><span class="shape shape-two"></span></div>
+      <div class="hero-photo-wrap">
+        <img src="photo.png" alt="Foto Hasan Fahmi" class="hero-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+        <div class="photo-placeholder" aria-hidden="true">HF<span>Tambahkan photo.png</span></div>
+      </div>
+      <div class="hero-content">
+        <div class="eyebrow">🎓 Pelajar RPL · XII RPL 1/2</div>
+        <h1>Hasan <span>Fahmi</span></h1>
+        <p class="hero-tagline">Learning. Building. Debugging. Growing.</p>
+        <p class="hero-description">Pelajar Rekayasa Perangkat Lunak yang berkomitmen untuk terus belajar, mengembangkan kompetensi di bidang teknologi, dan memberi manfaat dengan sentuhan humanis.</p>
+        <div class="contact-chips">
+          <a href="tel:082337082061">☎ 082337082061</a>
+          <a href="mailto:hasanfahmi220410@gmail.com">✉ hasanfahmi220410@gmail.com</a>
+          <span>⌖ Probolinggo, Jawa Timur</span>
+        </div>
+        <div class="hero-actions"><a class="btn btn-primary" href="#portfolio">⌘ Lihat Portofolio</a><button class="btn btn-outline" onclick="window.print()">⇩ Download / Cetak CV</button></div>
+      </div>
+      <div class="hero-note">“Belajar dengan tekun,<br>bertumbuh tanpa henti.”</div>
+    </section>
+
+    <section class="section-grid top-grid">
+      <article class="panel about-panel" id="about">
+        <div class="section-title"><span class="title-icon">◉</span><h2>Tentang Saya</h2></div>
+        <p>Saya adalah pelajar RPL yang memiliki ketertarikan pada pemrograman, pengembangan aplikasi, dan teknologi digital. Saya percaya teknologi harus digunakan dengan bijak, disertai nilai etika, kolaborasi, dan kebermanfaatan bagi sesama.</p>
+        <blockquote class="quote">“Bukan tentang bisa kompetensi apa saja diri ini, melainkan seberapa kuat dan bertahannya mind, body dan life pada soul kompetensi itu sendiri.”</blockquote>
+        <div class="profile-details">
+          <div><small>Nama</small><strong>Hasan Fahmi</strong></div><div><small>Kelas</small><strong>XII RPL 1/2</strong></div>
+          <div><small>Tanggal lahir</small><strong>22 April 2010</strong></div><div><small>Hobi</small><strong>Sepak bola</strong></div>
+          <div><small>Program studi</small><strong>Rekayasa Perangkat Lunak</strong></div><div><small>Fokus</small><strong>Software Developer</strong></div>
+        </div>
+      </article>
+
+      <article class="panel skills-panel" id="skills">
+        <div class="section-title"><span class="title-icon">⚙</span><h2>Kompetensi Utama</h2></div>
+        <div class="skill-list">
+          <div class="skill"><span class="skill-icon blue">⌘</span><div><strong>Software Development</strong><small>Web, aplikasi & logika pemrograman</small></div></div>
+          <div class="skill"><span class="skill-icon green">▦</span><div><strong>Digital Productivity</strong><small>Word, Excel, mengetik 10 jari</small></div></div>
+          <div class="skill"><span class="skill-icon purple">✦</span><div><strong>AI-Assisted Learning</strong><small>Belajar & eksplorasi dengan AI</small></div></div>
+          <div class="skill"><span class="skill-icon cyan">♟</span><div><strong>Communication Skills</strong><small>Komunikatif, santun, kolaboratif</small></div></div>
+        </div>
+      </article>
+
+      <article class="panel swot-panel">
+        <div class="section-title"><span class="title-icon">▥</span><h2>Analisis SWOT</h2></div>
+        <div class="swot-grid">
+          <div class="swot-card strengths"><h3>Strengths <small>Kekuatan</small></h3><ul><li>Semangat belajar</li><li>Mudah beradaptasi</li><li>Komunikasi baik</li></ul></div>
+          <div class="swot-card weaknesses"><h3>Weaknesses <small>Kelemahan</small></h3><ul><li>Pengalaman proyek terbatas</li><li>Perlu pendalaman teknis</li><li>Melatih konsistensi</li></ul></div>
+          <div class="swot-card opportunities"><h3>Opportunities <small>Peluang</small></h3><ul><li>Perkembangan digital</li><li>Kolaborasi dan AI</li><li>Proyek dari kebutuhan nyata</li></ul></div>
+          <div class="swot-card threats"><h3>Threats <small>Tantangan</small></h3><ul><li>Teknologi cepat berubah</li><li>Persaingan kompetensi</li><li>Risiko bergantung pada AI</li></ul></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section-grid mid-grid">
+      <article class="panel experience-panel">
+        <div class="section-title"><span class="title-icon">▣</span><h2>Pengalaman & Refleksi</h2></div>
+        <p>Saya mengeksplorasi keterampilan mengetik 10 jari, Microsoft Word, Excel, dan pengolahan dokumen untuk kebutuhan nyata, seperti pengetikan dokumen dan pekerjaan administrasi. Dari pengalaman ini saya belajar tentang pelayanan, ketelitian, dan peluang wirausaha berbasis kompetensi.</p>
+        <ul class="check-list"><li>Eksplorasi monetasi kompetensi secara bertanggung jawab</li><li>Belajar dari kesalahan melalui proses debugging</li><li>Menjaga sikap, rendah hati, dan empati</li><li>Terbuka pada arahan guru dan kolaborasi teman</li></ul>
+      </article>
+      <article class="panel roadmap-panel" id="roadmap">
+        <div class="section-title"><span class="title-icon">◎</span><h2>Roadmap Pengembangan 2026–2030</h2></div>
+        <div class="timeline">
+          <div class="timeline-item"><span class="year">2026</span><div><strong>Foundation & Exploration</strong><small>Memperkuat dasar coding dan produktivitas digital.</small></div></div>
+          <div class="timeline-item"><span class="year">2027</span><div><strong>Skill Consolidation</strong><small>Mendalami web development, database, dan API.</small></div></div>
+          <div class="timeline-item"><span class="year">2028</span><div><strong>Project & Application</strong><small>Membangun proyek yang menjawab kebutuhan nyata.</small></div></div>
+          <div class="timeline-item"><span class="year">2029</span><div><strong>Professional Adaptation</strong><small>Meningkatkan kualitas, analisis, dan kolaborasi.</small></div></div>
+          <div class="timeline-item"><span class="year">2030</span><div><strong>Independent & Beneficial Creation</strong><small>Menjadi developer mandiri yang memberi manfaat.</small></div></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section-grid bottom-grid">
+      <article class="panel portfolio-panel" id="portfolio">
+        <div class="section-title"><span class="title-icon">▰</span><h2>Portofolio</h2><span class="section-caption">Contoh bidang karya</span></div>
+        <div class="project-grid">
+          <div class="project-card"><div class="project-art code-art">〈 / 〉</div><div class="project-body"><span class="project-label">Web Development</span><h3>Website Portfolio</h3><p>Website personal dan latihan pengembangan web.</p></div></div>
+          <div class="project-card"><div class="project-art store-art">▤</div><div class="project-body"><span class="project-label">Product Concept</span><h3>Web Store Template</h3><p>Konsep katalog produk digital dan dashboard admin.</p></div></div>
+          <div class="project-card"><div class="project-art app-art">▥</div><div class="project-body"><span class="project-label">Personal Project</span><h3>Money Tracker</h3><p>Eksplorasi aplikasi pencatatan keuangan berbasis Laravel.</p></div></div>
+        </div>
+        <p class="portfolio-note">Karya dan proyek akan ditambahkan seiring proses belajar dan pengembangan.</p>
+      </article>
+      <article class="panel message-panel">
+        <div class="section-title"><span class="title-icon">✉</span><h2>Prinsip & Komitmen</h2></div>
+        <p>Saya berkomitmen untuk terus belajar, beradaptasi dengan teknologi, menjaga sikap, dan memberi manfaat melalui kompetensi yang saya miliki.</p>
+        <blockquote class="quote">Senyum adalah cara menjaga hati, menghormati sesama, dan mensyukuri hidup.</blockquote>
+        <button class="btn btn-primary full" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hubungi Saya ↗</button>
+      </article>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div><div class="brand footer-brand"><span class="brand-mark">HF</span><span>Hasan Fahmi</span></div><p>Pelajar · Developer in Progress</p></div>
+      <div class="contact-info"><h3>Kontak</h3><a href="tel:082337082061">☎ 082337082061</a><a href="mailto:hasanfahmi220410@gmail.com">✉ hasanfahmi220410@gmail.com</a><span>⌖ Probolinggo, Jawa Timur</span></div>
+      <div class="contact-cta"><h3>Terus Bertumbuh</h3><p>Belajar, membangun, dan berkolaborasi untuk masa depan.</p><a class="btn btn-green" href="https://wa.me/6282337082061" target="_blank" rel="noreferrer">Chat via WhatsApp ↗</a></div>
+    </section>
+  </main>
+  <footer class="footer"><span>© <span id="year"></span> Hasan Fahmi. All rights reserved.</span><span>Learning. Building. Debugging. Growing. Contributing.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
